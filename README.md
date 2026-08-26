@@ -86,12 +86,7 @@ agreement is not the goal; knowing how far off you are, is.
 
 Do them in order. Each one should leave you with a program that runs.
 
-### 1 -- Read the log (~8 min)
-Print, per engineer, how many events of each type they generated.
-
-*Done when:* `python main.py` prints a 14-row table of per-engineer event counts.
-
-### 2 -- Features and a leaderboard (~15 min)
+### 1 -- Features and a leaderboard (~20 min)
 Rebuild each incident's timeline from the interleaved stream, derive per-engineer
 features from it, combine them into one score, and print the ranking.
 
@@ -100,10 +95,13 @@ thinking about: comparing a raw sev1 clock against a raw sev4 clock is not a fai
 comparison, and neither is comparing someone's 58 incidents against someone
 else's 16.
 
+Get something on screen early. A per-engineer count printed at minute ten is
+worth more than a perfect scorer at minute forty.
+
 *Done when:* `python main.py` prints a leaderboard of all 14 engineers, ranked,
 with their score and the features behind it.
 
-### 3 -- Bring in the text (~15 min)
+### 2 -- Bring in the text (~15 min)
 Run every incident's text through `EnrichmentClient` and fold the result into
 your score. 450 calls at ~65ms each is ~30 seconds if you do them one at a time.
 Do better than that without tripping the rate limit.
@@ -112,7 +110,7 @@ Do better than that without tripping the rate limit.
 `peak_in_flight` at or under 8 with zero failures, and the enrichment step
 finishes in a few seconds rather than half a minute.
 
-### 4 -- Is the ranking any good? (~12 min)
+### 3 -- Is the ranking any good? (~14 min)
 Score your leaderboard against `data/golden.json`. Implement the metric
 yourself -- pairwise agreement over the labelled pairs is the obvious one;
 precision@k or NDCG against the tiers also works.
@@ -129,5 +127,3 @@ exists.
 - Google, read docs, read `enrichment.py`, and ask an AI **research** questions
   ("how does `asyncio.Semaphore` work?", "what's `itertools.groupby` do?").
 - Do **not** paste the task into an AI and do not have one write the code.
-- Say what you are about to do before you write it. Thinking out loud is
-  half of what is being looked at here.
