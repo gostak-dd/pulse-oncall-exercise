@@ -1,0 +1,117 @@
+{
+  "_about": "Hand-labelled by the SRE lead after a quarter of on-call reviews. 'tiers' is a coarse bucketing of all 14 responders (1 = strongest). 'pairs' are 22 head-to-head judgments she felt confident about.",
+  "tiers": {
+    "eng_amara": 1,
+    "eng_bo": 2,
+    "eng_chen": 1,
+    "eng_dara": 2,
+    "eng_emeka": 2,
+    "eng_farrah": 1,
+    "eng_gil": 3,
+    "eng_hana": 2,
+    "eng_ivo": 3,
+    "eng_juno": 2,
+    "eng_kaz": 3,
+    "eng_lior": 3,
+    "eng_mira": 1,
+    "eng_noor": 3
+  },
+  "pairs": [
+    {
+      "better": "eng_emeka",
+      "worse": "eng_noor"
+    },
+    {
+      "better": "eng_dara",
+      "worse": "eng_hana"
+    },
+    {
+      "better": "eng_dara",
+      "worse": "eng_gil"
+    },
+    {
+      "better": "eng_bo",
+      "worse": "eng_noor"
+    },
+    {
+      "better": "eng_mira",
+      "worse": "eng_juno"
+    },
+    {
+      "better": "eng_farrah",
+      "worse": "eng_kaz"
+    },
+    {
+      "better": "eng_bo",
+      "worse": "eng_hana"
+    },
+    {
+      "better": "eng_amara",
+      "worse": "eng_dara"
+    },
+    {
+      "better": "eng_farrah",
+      "worse": "eng_ivo"
+    },
+    {
+      "better": "eng_lior",
+      "worse": "eng_ivo"
+    },
+    {
+      "better": "eng_bo",
+      "worse": "eng_kaz"
+    },
+    {
+      "better": "eng_hana",
+      "worse": "eng_ivo"
+    },
+    {
+      "better": "eng_amara",
+      "worse": "eng_gil"
+    },
+    {
+      "better": "eng_dara",
+      "worse": "eng_bo"
+    },
+    {
+      "better": "eng_emeka",
+      "worse": "eng_ivo"
+    },
+    {
+      "better": "eng_juno",
+      "worse": "eng_emeka"
+    },
+    {
+      "better": "eng_farrah",
+      "worse": "eng_noor"
+    },
+    {
+      "better": "eng_mira",
+      "worse": "eng_emeka"
+    },
+    {
+      "better": "eng_chen",
+      "worse": "eng_gil"
+    },
+    {
+      "better": "eng_emeka",
+      "worse": "eng_hana"
+    },
+    {
+      "better": "eng_juno",
+      "worse": "eng_bo"
+    },
+    {
+      "better": "eng_mira",
+      "worse": "eng_bo"
+    },
+    {
+      "better": "eng_amara",
+      "worse": "eng_lior"
+    },
+    {
+      "better": "eng_hana",
+      "worse": "eng_lior"
+    }
+  ]
+}
