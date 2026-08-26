@@ -9,7 +9,6 @@ responders, and a number that says how much that ranking agrees with the SRE
 lead's own judgment.
 
 No third-party dependencies. Standard library only, Python 3.9+.
-**No pandas, no numpy, no scipy** -- that constraint is deliberate.
 
 ```
 .
